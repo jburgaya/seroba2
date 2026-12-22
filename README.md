@@ -1,6 +1,23 @@
 # SeroBA
 This the repository of SeroBA v2, it is based on the original [Wellcome Sanger Institute Pathogen Informatics' SeroBA](https://github.com/sanger-pathogens/seroba). As the original SeroBA is no longer maintained, this version aims to integrate bug fixes and database updates to provide a stable, updated, and containerised version of SeroBA. 
 
+## How to Run on Cluster
+
+1. Download the image, only once, and check that SeroBA works
+
+```
+cd /storage/research/ifik_miclab/Project_1000_carriage
+singularity pull seroba.sif docker://sangerbentleygroup/seroba
+singularity exec seroba.sif seroba version
+```
+2. Modify seroba.sh: input and output dir, seroba.sif location and reads extension (```_1.fq.fz```)
+
+3. Submit
+
+```
+sbatch run_seroba.sh
+```
+
 ## About 
 SeroBA is a k-mer based Pipeline to identify the Serotype from Illumina NGS reads for given references.
 
