@@ -6,7 +6,6 @@ This the repository of SeroBA v2, it is based on the original [Wellcome Sanger I
 1. Download the image, only once, and check that SeroBA works
 
 ```
-cd /storage/research/ifik_miclab/Project_1000_carriage
 singularity pull seroba.sif docker://sangerbentleygroup/seroba
 singularity exec seroba.sif seroba version
 ```
